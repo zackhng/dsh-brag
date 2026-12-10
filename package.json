@@ -1,0 +1,18 @@
+{
+  "name": "dsh-brag",
+  "version": "0.6.0",
+  "description": "DeepSeek Harness wrapper for latent-spaces/brag: exposes the /brag and /brag-slim skills to DSH through its skill provider.",
+  "type": "module",
+  "main": "lib/index.js",
+  "license": "MIT",
+  "private": true,
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.2",
+    "@deepseek-ai/dsh-skill-filesystem": "^0.2.2-rc.5"
+  }
+}

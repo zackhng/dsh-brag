@@ -1,0 +1,7 @@
+# Bundle patch: mounts dsh-brag on the profile root and points it at the
+# skills folder of the cloned latent-spaces/brag repo.
+- insert:
+    - id: dsh-brag
+      name: dsh-brag
+      config:
+        skillDir: C:/Users/zhaoh/Desktop/dsh-brag/skills
